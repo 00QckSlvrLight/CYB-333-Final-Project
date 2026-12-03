@@ -1,0 +1,10 @@
+timestamp,username,ip_address,total_failed_attempts,status
+Dec 3 08:05:12,admin,192.0.2.20,1,Below threshold
+Dec 3 08:10:15,root,198.51.100.50,6,Potential brute-force attack
+Dec 3 08:10:18,root,198.51.100.50,6,Potential brute-force attack
+Dec 3 08:10:21,admin,198.51.100.50,6,Potential brute-force attack
+Dec 3 08:10:24,admin,198.51.100.50,6,Potential brute-force attack
+Dec 3 08:10:27,test,198.51.100.50,6,Potential brute-force attack
+Dec 3 08:10:30,test,198.51.100.50,6,Potential brute-force attack
+Dec 3 08:20:05,student,192.0.2.40,2,Below threshold
+Dec 3 08:20:10,student,192.0.2.40,2,Below threshold
